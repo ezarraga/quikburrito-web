@@ -8,7 +8,7 @@ _Not decided yet. Record each choice in `decisions/` and summarize it here._
 | Styling | _TODO (e.g. Tailwind, CSS modules)_ | |
 | Hosting | _TODO (e.g. Vercel, Netlify)_ | |
 | POS | **Clover** (restaurant's existing system) | Given |
-| Payments / ordering | _TODO: Clover Online Ordering link, or Clover API_ | |
+| Payments / ordering | _Undecided, leaning: native order flow on our site that calls the Clover API_ | see questions/open.md |
 | Menu data | _TODO: pull from Clover inventory API, or maintain on the site?_ | |
 
 ## Conventions

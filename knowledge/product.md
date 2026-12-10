@@ -16,7 +16,7 @@ _TODO: e.g. local lunch crowd, students, families._
 - [x] Show off the brand (look, story, food photography)
 - [ ] Show the menu with prices and photos
 - [ ] Locations, hours, contact
-- [ ] Online ordering? _TODO: link out to Clover Online Ordering, embed it, or build our own on the Clover API?_
+- [ ] Online ordering: **undecided, leaning native.** Option A: send customers to Clover Online Ordering. Option B (leaning): customers order on our site and we call the Clover API to place the order, so ordering feels native to the QuikBurrito brand.
 - [ ] Catering / about / careers pages? _TODO_
 
 ## What success looks like
