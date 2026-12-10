@@ -17,6 +17,7 @@ _TODO: e.g. local lunch crowd, students, families._
 - [ ] Show the menu with prices and photos
 - [ ] Locations, hours, contact
 - [ ] Online ordering: **undecided, leaning native.** Option A: send customers to Clover Online Ordering. Option B (leaning): customers order on our site and we call the Clover API to place the order, so ordering feels native to the QuikBurrito brand.
+- [ ] Table QR ordering (dine-in): **decided** - Clover Scan to Order, one QR code per table. See `modules/table-qr-ordering.md`.
 - [ ] Catering / about / careers pages? _TODO_
 
 ## What success looks like
