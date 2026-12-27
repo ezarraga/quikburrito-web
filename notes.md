@@ -6,6 +6,18 @@ that needs an answer moves to `questions/open.md`.
 
 ---
 
+## 2026-12-27
+- Elani: finish the website. Sent the logo and the DoorDash link as the menu source.
+- Built Home, Menu, Locations, About and Order pages, plus the Clover menu connection (tested against a fake Clover only).
+- The full 39-item menu came from the ordering page on quikburritofountainhills.com. Address, phone and hours come from quikburritofountainhills.com.
+- Elani owns quikburritoco.com on Cloudflare.
+- Elani chose Cloudflare for hosting. The project now builds and runs in Cloudflare's local runtime; nothing is deployed.
+- Elani: keep the online prices as they are for now.
+- Elani: FOX Ordering is being dropped, so never link to it. Clover-hosted or native ordering is still open.
+- Elani wants to be part of the process: show one page at a time and wait for a yes. Online ordering is paused.
+- Elani: first look was too cartoony, colors are fine. Redid the homepage only, with grey photo placeholders, then revised it from the Chipotle screenshot Elani sent. Other pages still have the old style.
+- Next: Elani reviews the homepage, then photos, Clover keys, hosting, then Sanity for staff editing.
+
 ## 2026-12-10
 - Set up the project skeleton (build, knowledge, modules, questions + root files).
 - Elani: QuikBurrito is a restaurant on Clover POS; site should be branding-focused, Chipotle-level polish. Moved to a GitHub repo.
