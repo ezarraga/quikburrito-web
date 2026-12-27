@@ -1,14 +1,23 @@
 import Link from "next/link";
+import { CutoutSlot } from "@/components/cutout-slot";
 import { LocationDetails } from "@/components/location-details";
 import { OrderButton } from "@/components/order-button";
 import { PhotoSlot } from "@/components/photo-slot";
-import { site } from "@/content/site";
+import { orderUrl, site } from "@/content/site";
 import { getMenu } from "@/lib/menu";
 import { dollars } from "@/lib/money";
 import "./home.css";
 
 /** Rebuild at most every 5 minutes, so the page picks up Clover changes and newly added keys. */
 export const revalidate = 300;
+
+function OrderLink({ name }: { name: string }) {
+  return (
+    <Link className="order-link" href={orderUrl} aria-label={`Order ${name}`}>
+      Order <span aria-hidden="true">&rarr;</span>
+    </Link>
+  );
+}
 
 export default async function HomePage() {
   const menu = await getMenu();
@@ -34,34 +43,29 @@ export default async function HomePage() {
       {popular.length > 0 && (
         <section className="band">
           <h2>Popular items</h2>
-          <ul className="popular">
+          <ul className="cutouts">
             {popular.map((item) => (
               <li key={item.id}>
-                <PhotoSlot label={item.name} />
-                <div>
-                  <h3>{item.name}</h3>
-                  {item.soldOut ? (
-                    <strong>Sold out</strong>
-                  ) : (
-                    item.price !== null && <strong>{dollars(item.price)}</strong>
-                  )}
-                </div>
-                {item.description && <p>{item.description}</p>}
+                <CutoutSlot name={item.name} />
+                <h3>{item.name}</h3>
+                {!item.soldOut && item.price !== null && <p>{dollars(item.price)}</p>}
+                {item.soldOut ? <p>Sold out</p> : <OrderLink name={item.name} />}
               </li>
             ))}
           </ul>
         </section>
       )}
 
-      <section className="band black">
+      <section className="band ruled">
         <h2>What are you having?</h2>
-        <ul className="home-categories">
+        <ul className="cutouts">
           {menu.map((category) => (
             <li key={category.id}>
               <Link href={`/menu#${category.id}`}>
-                <PhotoSlot label={category.name} />
-                <span>{category.name}</span>
+                <CutoutSlot name={category.name} />
+                <h3>{category.name}</h3>
               </Link>
+              <OrderLink name={category.name} />
             </li>
           ))}
         </ul>

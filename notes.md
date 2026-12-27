@@ -15,7 +15,7 @@ that needs an answer moves to `questions/open.md`.
 - Elani: keep the online prices as they are for now.
 - Elani: FOX Ordering is being dropped, so never link to it. Clover-hosted or native ordering is still open.
 - Elani wants to be part of the process: show one page at a time and wait for a yes. Online ordering is paused.
-- Elani: first look was too cartoony, colors are fine. Redid the homepage only, with grey photo boxes. Other pages still have the old style.
+- Elani: first look was too cartoony, colors are fine. Redid the homepage only, with grey photo placeholders, then revised it from the Chipotle screenshot Elani sent. Other pages still have the old style.
 - Next: Elani reviews the homepage, then photos, Clover keys, hosting, then Sanity for staff editing.
 
 ## 2026-12-10

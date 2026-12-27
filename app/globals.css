@@ -179,7 +179,6 @@ a {
 }
 
 .brand {
-  margin-right: auto;
   text-decoration: none;
 }
 
@@ -200,13 +199,16 @@ img[src*="logo"] {
 
 .site-header nav {
   display: flex;
-  gap: 28px;
+  gap: 32px;
+  margin-right: auto;
+  padding-left: 12px;
 }
 
 .site-header nav a {
   padding: 10px 0;
-  font-weight: 600;
+  font: 800 26px/1.1 var(--font-display), Impact, sans-serif;
   text-decoration: none;
+  text-transform: uppercase;
 }
 
 .site-header nav a:hover,
@@ -214,13 +216,22 @@ img[src*="logo"] {
   box-shadow: inset 0 -4px var(--black);
 }
 
-.site-header .button,
 .site-footer .button {
   border-radius: 6px;
 }
 
-.site-header .button {
+.header-icon {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
   min-height: 48px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.header-icon:hover,
+.header-icon[aria-current] {
+  box-shadow: inset 0 -4px var(--black);
 }
 
 .menu-toggle {
@@ -418,7 +429,11 @@ img[src*="logo"] {
 
 @media (max-width: 760px) {
   .site-header {
-    gap: 16px;
+    gap: 8px;
+  }
+
+  .brand {
+    margin-right: auto;
   }
 
   .wordmark {
@@ -431,8 +446,18 @@ img[src*="logo"] {
     height: 44px;
   }
 
-  .site-header .button {
-    padding-inline: 20px;
+  .header-icon {
+    justify-content: center;
+    min-width: 44px;
+  }
+
+  /* Icons only on phones; screen readers still get the words. */
+  .header-icon span {
+    position: absolute;
+    overflow: hidden;
+    width: 1px;
+    height: 1px;
+    clip-path: inset(50%);
   }
 
   .menu-toggle {
@@ -485,20 +510,21 @@ img[src*="logo"] {
 
 @media (max-width: 360px) {
   .site-header {
-    gap: 10px;
+    gap: 0;
+    padding-inline: 12px;
+  }
+
+  .brand {
+    flex: none;
   }
 
   .site-header .wordmark {
     gap: 6px;
-    font-size: 21px;
+    font-size: 20px;
   }
 
   .site-header .wordmark img {
     width: 36px;
     height: 36px;
-  }
-
-  .site-header .button {
-    padding-inline: 14px;
   }
 }
