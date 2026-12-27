@@ -17,6 +17,8 @@ export type Site = {
   isPreview: boolean;
   tagline: string;
   intro: string;
+  /** Shown on the homepage. Names must match the menu exactly. */
+  popularItems: string[];
   locations: Location[];
   story: string[] | null;
 };
@@ -26,6 +28,8 @@ export const site: Site = {
   isPreview: true,
   tagline: "Rolled tight. Ready quik.",
   intro: "Burritos, birria tacos, bowls and quesadillas in Fountain Hills, Arizona.",
+  // The three "Popular Items" on the restaurant's old ordering page.
+  popularItems: ["Bandera Burrito", "Street Tacos", "Burrito Bowl"],
   locations: [
     {
       name: "Fountain Hills",

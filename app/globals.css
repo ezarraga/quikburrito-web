@@ -184,6 +184,8 @@ a {
 }
 
 .wordmark {
+  font-style: normal;
+  text-transform: uppercase;
   display: inline-flex;
   align-items: center;
   gap: 12px;
@@ -212,6 +214,11 @@ img[src*="logo"] {
   box-shadow: inset 0 -4px var(--black);
 }
 
+.site-header .button,
+.site-footer .button {
+  border-radius: 6px;
+}
+
 .site-header .button {
   min-height: 48px;
 }
@@ -227,71 +234,10 @@ img[src*="logo"] {
   font-weight: 600;
 }
 
-/* Home */
-
-.hero {
-  display: grid;
-  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
-  align-items: center;
-  overflow: hidden;
-  padding: 0 var(--gutter);
-  background: var(--yellow);
-}
-
-.hero-copy {
-  display: grid;
-  gap: 24px;
-  padding: 56px 0;
-}
-
-.hero-copy p {
-  max-width: 24em;
-  font-size: clamp(19px, 1.7vw, 24px);
-}
-
-.hero-art {
-  display: block;
-  align-self: end;
-  width: 100%;
-  max-height: 780px;
-}
-
-.category-tiles {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
-  gap: 16px;
-  margin-top: 40px;
-}
-
-.category-tiles a {
-  display: grid;
-  align-content: start;
-  height: 100%;
-  gap: 12px;
-  padding: 24px 20px 18px;
-  border-radius: 20px;
-  background: var(--panel);
-  font: italic 800 34px/1 var(--font-display), Impact, sans-serif;
-  text-decoration: none;
-}
-
-.category-tiles a:hover {
-  background: var(--yellow);
-  color: var(--black);
-}
-
 .split {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 32px 6vw;
-}
-
-.story {
-  align-items: center;
-}
-
-.story h2 {
-  margin-bottom: 20px;
 }
 
 .split p {
@@ -409,8 +355,7 @@ img[src*="logo"] {
   gap: 40px 6vw;
 }
 
-.about img,
-.story img {
+.about img {
   width: min(100%, 420px);
   height: auto;
 }
@@ -520,29 +465,10 @@ img[src*="logo"] {
     text-decoration-thickness: 3px;
   }
 
-  .hero,
   .split,
   .menu-section,
   .about {
     grid-template-columns: minmax(0, 1fr);
-  }
-
-  .hero-copy {
-    padding: 40px 0 0;
-  }
-
-  .hero-art {
-    max-height: 460px;
-  }
-
-  .category-tiles {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 12px;
-  }
-
-  .category-tiles a {
-    padding: 16px;
-    font-size: 28px;
   }
 
   .menu-heading {

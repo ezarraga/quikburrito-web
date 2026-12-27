@@ -39,7 +39,7 @@ Self-review by the AI that built it, using the checklists.
 | Content | Prices are the online ones | should fix | accepted by Elani for now |
 | Content | No allergen information | must fix | no, ask the restaurant |
 | Content | Tagline and headings are ours, not the restaurant's | should fix | no, needs approval |
-| Design | Illustrations stand in for food photos | should fix | no, needs photos |
+| Design (Elani) | Too cartoony; wants the feel of Chipotle or Someburros | must fix | homepage redone, other pages wait for Elani's review |
 | Security | Clover token is read on the server only and never sent to the browser | nit | yes |
 | Code | Clover code not yet run against a real account | should fix | no, needs keys |
 
