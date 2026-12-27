@@ -3,7 +3,6 @@
 Format: **Q:** question · **Asked:** date · **Who can answer:** · **Blocks:** what's waiting on it
 
 - **Q:** For ordering, should the site link out to Clover Online Ordering, embed it, or build a custom flow on the Clover API? Elani leans toward the native flow calling the Clover API, for a more on-brand experience; still open for discussion. · **Asked:** 2026-12-10 · **Who can answer:** Elani / restaurant · **Blocks:** ordering module, tech stack
-- **Q:** Is quikburritofountainhills.com the restaurant's own site, and should Order buttons go to its ordering page for now? · **Asked:** 2026-12-27 · **Who can answer:** Elani / restaurant · **Blocks:** ordering, domain
 - **Q:** Does this site cover Anthem as well as Fountain Hills? · **Asked:** 2026-12-27 · **Who can answer:** Elani / restaurant · **Blocks:** Locations page
 - **Q:** Is the restaurant closed Sunday and Monday? · **Asked:** 2026-12-27 · **Who can answer:** restaurant · **Blocks:** hours
 - **Q:** What is the restaurant's story, in a few sentences? · **Asked:** 2026-12-27 · **Who can answer:** restaurant · **Blocks:** About page

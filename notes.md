@@ -13,6 +13,7 @@ that needs an answer moves to `questions/open.md`.
 - Elani owns quikburritoco.com on Cloudflare.
 - Elani chose Cloudflare for hosting. The project now builds and runs in Cloudflare's local runtime; nothing is deployed.
 - Elani: keep the online prices as they are for now.
+- Elani: FOX Ordering is being dropped, so never link to it. Clover-hosted or native ordering is still open.
 - Next: photos, Clover keys, hosting, then Sanity for staff editing.
 
 ## 2026-12-10
