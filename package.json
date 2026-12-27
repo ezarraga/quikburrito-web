@@ -10,7 +10,8 @@
     "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
     "lint": "eslint",
     "typecheck": "next typegen && tsc --noEmit",
-    "test": "node --test \"lib/*.test.ts\""
+    "test": "node --test \"lib/*.test.ts\"",
+    "fake-clover": "node scripts/fake-clover.ts"
   },
   "dependencies": {
     "@opennextjs/cloudflare": "^1.21.2",

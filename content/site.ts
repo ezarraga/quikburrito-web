@@ -1,3 +1,5 @@
+import type { OrderHours } from "@/lib/order-hours";
+
 /**
  * Everything on the site that isn't the menu. This is the file to edit when
  * the restaurant sends its details. `null` means "we don't know yet": the page
@@ -35,6 +37,14 @@ export const site: Site = {
     },
   ],
   story: null,
+};
+
+/** When the site takes online orders. Keep it in step with the hours above. */
+export const orderHours: OrderHours = {
+  timeZone: "America/Phoenix",
+  days: [2, 3, 4, 5, 6],
+  opens: 9,
+  closes: 20,
 };
 
 /** Every Order button on the site uses this one link. */

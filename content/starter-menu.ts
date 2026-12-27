@@ -1,4 +1,4 @@
-import type { MenuCategory } from "@/lib/menu-types";
+import type { MenuCategory } from "../lib/menu-types";
 
 /**
  * Shown until Clover is connected. Copied on 2026-12-27 from the Fountain Hills
@@ -144,5 +144,6 @@ export const starterMenu: MenuCategory[] = Object.entries(starter).map(([categor
     description: description ?? null,
     price: Math.round(price * 100),
     soldOut: false,
+    optionGroups: [],
   })),
 }));

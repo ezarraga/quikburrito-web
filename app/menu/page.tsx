@@ -2,13 +2,12 @@ import type { Metadata } from "next";
 import { FoodArt } from "@/components/food-art";
 import { OrderButton } from "@/components/order-button";
 import { getMenu } from "@/lib/menu";
+import { dollars } from "@/lib/money";
 
 export const metadata: Metadata = { title: "Menu" };
 
 /** Rebuild at most every 5 minutes, so the page picks up Clover changes and newly added keys. */
 export const revalidate = 300;
-
-const dollars = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" });
 
 export default async function MenuPage() {
   const menu = await getMenu();
@@ -41,7 +40,7 @@ export default async function MenuPage() {
                 {item.soldOut ? (
                   <strong>Sold out</strong>
                 ) : (
-                  item.price !== null && <strong>{dollars.format(item.price / 100)}</strong>
+                  item.price !== null && <strong>{dollars(item.price)}</strong>
                 )}
                 {item.description && <p>{item.description}</p>}
               </li>

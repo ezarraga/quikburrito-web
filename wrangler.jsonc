@@ -12,6 +12,11 @@
   "r2_buckets": [
     { "binding": "NEXT_INC_CACHE_R2_BUCKET", "bucket_name": "quikburrito-web-cache" }
   ],
+  // Slows down anyone using the checkout to test stolen cards. Counted per visitor address.
+  "ratelimits": [
+    { "name": "ORDER_LIMIT", "namespace_id": "1001", "simple": { "limit": 5, "period": 60 } },
+    { "name": "QUOTE_LIMIT", "namespace_id": "1002", "simple": { "limit": 40, "period": 60 } }
+  ],
   "durable_objects": {
     "bindings": [{ "name": "NEXT_CACHE_DO_QUEUE", "class_name": "DOQueueHandler" }]
   },

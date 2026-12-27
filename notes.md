@@ -6,6 +6,12 @@ that needs an answer moves to `questions/open.md`.
 
 ---
 
+## 2026-12-27 (online ordering, paused)
+- Elani paused building to be part of the process. Don't continue until Elani answers.
+- Draft pickup ordering page saved on branch `claude/project-thread-uvw8iu`, on top of the first-site branch. No pull request, nothing deployed, off unless `ORDERING_ENABLED=true`.
+- Tried only against a stand-in for Clover (`npm run fake-clover`), never real Clover or its sandbox. Item choices and tax there are made up.
+- Not done: small design fixes, build plan, module and decision files, `.env.example`, reviewers, Clover sandbox test.
+
 ## 2026-12-27
 - Elani: finish the website. Sent the logo and the DoorDash link as the menu source.
 - Built Home, Menu, Locations, About and Order pages, plus the Clover menu connection (tested against a fake Clover only).
