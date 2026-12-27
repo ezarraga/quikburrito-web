@@ -17,6 +17,7 @@ haven't figured out yet (questions), and how work gets built and reviewed (build
 | `knowledge/` | Durable facts: product, brand, tech stack, glossary, decisions |
 | `modules/` | One file per feature/area of the site (menu, ordering, checkout...) |
 | `questions/` | Open questions waiting on an answer, and the answered archive |
+| `app/`, `components/`, `content/`, `lib/` | The website itself |
 | `build/` | The build process: plans, reviewer checklists, active and finished builds |
 
 ## How work flows
@@ -26,6 +27,14 @@ haven't figured out yet (questions), and how work gets built and reviewed (build
 3. Building it follows `build/README.md`: plan → build → review → ship.
 4. Anything learned along the way goes back into `knowledge/`.
 
-## Getting started (once there's code)
+## Getting started
 
-_TODO: install, run, deploy commands._
+```
+npm install
+npm run dev        # then open http://localhost:3000
+```
+
+Before a pull request: `npm test && npm run typecheck && npm run lint && npm run build`
+
+To connect Clover or change where the Order buttons go, copy `.env.example` to
+`.env.local` and fill it in. Hosting isn't set up yet.

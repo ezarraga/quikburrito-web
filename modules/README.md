@@ -8,6 +8,7 @@ supposed to do, and where is it at?"
 
 | Module | Status | File |
 |--------|--------|------|
+| Website pages | building | `website.md` |
 | _e.g. Menu_ | idea | `menu.md` |
 | _e.g. Ordering / cart_ | idea | `ordering.md` |
 | _e.g. Checkout_ | idea | `checkout.md` |
