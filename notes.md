@@ -12,7 +12,8 @@ that needs an answer moves to `questions/open.md`.
 - The full 39-item menu came from the ordering page on quikburritofountainhills.com. Address, phone and hours come from quikburritofountainhills.com.
 - Elani owns quikburritoco.com on Cloudflare.
 - Elani chose Cloudflare for hosting. The project now builds and runs in Cloudflare's local runtime; nothing is deployed.
-- Next: confirm prices, photos, Clover keys, hosting, then Sanity for staff editing.
+- Elani: keep the online prices as they are for now.
+- Next: photos, Clover keys, hosting, then Sanity for staff editing.
 
 ## 2026-12-10
 - Set up the project skeleton (build, knowledge, modules, questions + root files).

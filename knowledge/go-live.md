@@ -24,7 +24,7 @@ Add the same two under Settings > Builds, so new deploys start with the Clover m
 Builds and deploy again.
 
 ## 3. Launch
-1. The restaurant approves prices, hours and wording.
+1. The restaurant approves the hours and wording.
 2. Set `isPreview` to `false` in `content/site.ts` and merge.
 3. In the Worker: Settings > Domains & Routes > Add > Custom Domain, then enter
    `quikburritoco.com`. If that name already has a CNAME record, it has to be removed first,

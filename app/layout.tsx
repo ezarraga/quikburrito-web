@@ -27,7 +27,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           Skip to content
         </a>
         {site.isPreview && (
-          <p className="preview-note">Preview: prices and wording are waiting on the restaurant.</p>
+          <p className="preview-note">Preview: this site is still being finished.</p>
         )}
         <SiteHeader />
         <main id="content">{children}</main>

@@ -36,7 +36,8 @@ Self-review by the AI that built it, using the checklists.
 | Accessibility | Focus outline was invisible on buttons | must fix | yes |
 | Design | Restaurant name wrapped to two lines on phones | should fix | yes |
 | Content | Order page said ordering is "coming soon" with no way to order | should fix | yes, now shows the phone number |
-| Content | Prices and allergens unconfirmed | must fix | no, blocks launch |
+| Content | Prices are the online ones | should fix | accepted by Elani for now |
+| Content | No allergen information | must fix | no, ask the restaurant |
 | Content | Tagline and headings are ours, not the restaurant's | should fix | no, needs approval |
 | Design | Illustrations stand in for food photos | should fix | no, needs photos |
 | Security | Clover token is read on the server only and never sent to the browser | nit | yes |

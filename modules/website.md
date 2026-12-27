@@ -10,7 +10,7 @@ Show off the brand, and get a hungry customer to the menu, the address or an ord
 ## Requirements
 - [x] Home, Menu, Locations, About, Order
 - [x] Full menu
-- [ ] Prices confirmed by the restaurant
+- [x] Prices: online prices kept for now (Elani, 2026-12-27)
 - [ ] Food photos
 - [ ] Staff can edit photos, hours and copy (Sanity)
 - [ ] Online ordering
