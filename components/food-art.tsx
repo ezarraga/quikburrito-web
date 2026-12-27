@@ -47,6 +47,17 @@ const drawings = {
       ))}
     </>
   ),
+  breakfast: (
+    <>
+      <ellipse cx="112" cy="106" rx="92" ry="56" fill="#3b4246" />
+      <ellipse cx="112" cy="98" rx="92" ry="54" fill="#6b757a" />
+      <ellipse cx="112" cy="98" rx="78" ry="43" fill="#2b3033" />
+      <path d="M190 74 l44 -30 q8 0 4 10 l-40 36Z" fill="#c92f17" />
+      <path d="M52 98 q-2 -24 26 -26 q18 -16 40 -4 q34 -4 40 18 q18 20 -8 32 q-22 18 -48 8 q-46 6 -50 -28Z" fill="#fff" />
+      <circle cx="104" cy="96" r="20" fill="#ffb300" />
+      <circle cx="98" cy="90" r="6" fill="#ffe08a" />
+    </>
+  ),
   chips: (
     <>
       <path d="M46 98 L92 24 L124 98Z" fill="#f5cf7d" />
@@ -72,8 +83,9 @@ const drawings = {
 function drawingFor(categoryName: string) {
   const name = categoryName.toLowerCase();
   if (/bowl|salad/.test(name)) return drawings.bowl;
-  if (/taco/.test(name)) return drawings.taco;
-  if (/quesadilla|favorite|special/.test(name)) return drawings.quesadilla;
+  if (/breakfast/.test(name)) return drawings.breakfast;
+  if (/taco|special/.test(name)) return drawings.taco;
+  if (/quesadilla/.test(name)) return drawings.quesadilla;
   if (/chip|side|dip|extra/.test(name)) return drawings.chips;
   if (/drink|beverage|soda|water/.test(name)) return drawings.drink;
   return drawings.burrito;

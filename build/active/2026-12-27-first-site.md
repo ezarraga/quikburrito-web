@@ -26,6 +26,7 @@ A complete, on-brand site that can go live once the restaurant's details are in.
 
 ## Log
 - 2026-12-27: Built and self-reviewed.
+- 2026-12-27: Added the full menu from the restaurant's ordering page.
 
 ## Review
 Self-review by the AI that built it, using the checklists.
@@ -35,7 +36,7 @@ Self-review by the AI that built it, using the checklists.
 | Accessibility | Focus outline was invisible on buttons | must fix | yes |
 | Design | Restaurant name wrapped to two lines on phones | should fix | yes |
 | Content | Order page said ordering is "coming soon" with no way to order | should fix | yes, now shows the phone number |
-| Content | Menu is partial, prices and allergens unconfirmed | must fix | no, blocks launch |
+| Content | Prices and allergens unconfirmed | must fix | no, blocks launch |
 | Content | Tagline and headings are ours, not the restaurant's | should fix | no, needs approval |
 | Design | Illustrations stand in for food photos | should fix | no, needs photos |
 | Security | Clover token is read on the server only and never sent to the browser | nit | yes |

@@ -13,8 +13,13 @@ Staff need to edit the site, and it must work with Clover above all.
 3. Webflow, Framer, Squarespace or Wix
 
 ## Decision
-Next.js on Vercel. Clover owns menu items, prices and sold-out status. Sanity will
+Next.js. Clover owns menu items, prices and sold-out status. Sanity will
 own photos, hours, promos and copy, in a later build.
+
+## Hosting update (2026-12-27)
+Vercel's free plan is for personal or non-commercial use only, so the restaurant would
+need the paid plan. Elani already has the domain, quikburritoco.com, on Cloudflare, which
+can also run Next.js. Hosting is therefore open again; see `questions/open.md`.
 
 ## Why
 Staff update the menu once, on the POS. A server-side framework keeps the Clover

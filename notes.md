@@ -9,8 +9,9 @@ that needs an answer moves to `questions/open.md`.
 ## 2026-12-27
 - Elani: finish the website. Sent the logo and the DoorDash link as the menu source.
 - Built Home, Menu, Locations, About and Order pages, plus the Clover menu connection (tested against a fake Clover only).
-- Only 7 menu items could be read online, so the menu is partial. Address, phone and hours come from quikburritofountainhills.com.
-- Next: full menu, photos, Clover keys, Vercel, then Sanity for staff editing.
+- The full 39-item menu came from the ordering page on quikburritofountainhills.com. Address, phone and hours come from quikburritofountainhills.com.
+- Elani owns quikburritoco.com on Cloudflare.
+- Next: confirm prices, photos, Clover keys, hosting, then Sanity for staff editing.
 
 ## 2026-12-10
 - Set up the project skeleton (build, knowledge, modules, questions + root files).

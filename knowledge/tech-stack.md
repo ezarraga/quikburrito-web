@@ -6,7 +6,7 @@ _Working choices, waiting on Elani's confirmation. Record each choice in `decisi
 |------|--------|---------------------|
 | Framework | Next.js 16 (App Router, TypeScript) | `decisions/2026-12-27-tech-stack.md` |
 | Styling | Plain CSS in `app/globals.css`, brand colors as variables | Small site, no extra tooling |
-| Hosting | Vercel (not set up yet) | `decisions/2026-12-27-tech-stack.md` |
+| Hosting | Undecided: Cloudflare (recommended) or Vercel Pro | `decisions/2026-12-27-tech-stack.md` |
 | POS | **Clover** (restaurant's existing system) | Given |
 | Payments / ordering | _Undecided, leaning: native order flow on our site that calls the Clover API_ | see questions/open.md |
 | Menu data | Clover inventory API (`lib/clover.ts`), refreshed every 5 minutes. `content/starter-menu.ts` until keys exist | `decisions/2026-12-27-tech-stack.md` |
