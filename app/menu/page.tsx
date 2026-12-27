@@ -5,6 +5,9 @@ import { getMenu } from "@/lib/menu";
 
 export const metadata: Metadata = { title: "Menu" };
 
+/** Rebuild at most every 5 minutes, so the page picks up Clover changes and newly added keys. */
+export const revalidate = 300;
+
 const dollars = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" });
 
 export default async function MenuPage() {

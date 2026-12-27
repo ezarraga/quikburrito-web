@@ -7,6 +7,9 @@ import { OrderButton } from "@/components/order-button";
 import { site } from "@/content/site";
 import { getMenu } from "@/lib/menu";
 
+/** Rebuild at most every 5 minutes, so the page picks up Clover changes and newly added keys. */
+export const revalidate = 300;
+
 export default async function HomePage() {
   const menu = await getMenu();
 

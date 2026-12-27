@@ -11,6 +11,7 @@ that needs an answer moves to `questions/open.md`.
 - Built Home, Menu, Locations, About and Order pages, plus the Clover menu connection (tested against a fake Clover only).
 - The full 39-item menu came from the ordering page on quikburritofountainhills.com. Address, phone and hours come from quikburritofountainhills.com.
 - Elani owns quikburritoco.com on Cloudflare.
+- Elani chose Cloudflare for hosting. The project now builds and runs in Cloudflare's local runtime; nothing is deployed.
 - Next: confirm prices, photos, Clover keys, hosting, then Sanity for staff editing.
 
 ## 2026-12-10

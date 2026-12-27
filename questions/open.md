@@ -10,4 +10,4 @@ Format: **Q:** question · **Asked:** date · **Who can answer:** · **Blocks:**
 - **Q:** What is the restaurant's story, in a few sentences? · **Asked:** 2026-12-27 · **Who can answer:** restaurant · **Blocks:** About page
 - **Q:** Should menu items and prices sync from Clover, or be edited on the site? · **Asked:** 2026-12-10 · **Who can answer:** Elani · **Blocks:** menu module
 - **Q:** Can we get food photos and a larger or vector logo? (Logo and colors arrived 2026-12-27.) · **Asked:** 2026-12-10 · **Who can answer:** restaurant · **Blocks:** `knowledge/brand.md`
-- **Q:** Is Next.js plus Sanity okay, hosted on Cloudflare (recommended) or Vercel Pro? (Built on that assumption, see `knowledge/decisions/2026-12-27-tech-stack.md`.) · **Asked:** 2026-12-10 · **Who can answer:** Elani · **Blocks:** `knowledge/tech-stack.md`
+- **Q:** Is Next.js plus Sanity okay? (Hosting is settled: Cloudflare.) (Built on that assumption, see `knowledge/decisions/2026-12-27-tech-stack.md`.) · **Asked:** 2026-12-10 · **Who can answer:** Elani · **Blocks:** `knowledge/tech-stack.md`

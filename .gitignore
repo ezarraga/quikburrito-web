@@ -33,6 +33,12 @@ Thumbs.db
 .claude/settings.local.json
 scratch/
 
+# Cloudflare
+.open-next/
+.wrangler/
+.dev.vars*
+!.dev.vars.example
+
 # Next.js generated
 next-env.d.ts
 *.tsbuildinfo

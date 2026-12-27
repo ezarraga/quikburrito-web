@@ -37,4 +37,6 @@ npm run dev        # then open http://localhost:3000
 Before a pull request: `npm test && npm run typecheck && npm run lint && npm run build`
 
 To connect Clover or change where the Order buttons go, copy `.env.example` to
-`.env.local` and fill it in. Hosting isn't set up yet.
+`.env.local` and fill it in. To run the site the way Cloudflare does: `npm run preview`
+
+Hosting: Cloudflare. Steps are in `knowledge/go-live.md`.

@@ -19,7 +19,7 @@ own photos, hours, promos and copy, in a later build.
 ## Hosting update (2026-12-27)
 Vercel's free plan is for personal or non-commercial use only, so the restaurant would
 need the paid plan. Elani already has the domain, quikburritoco.com, on Cloudflare, which
-can also run Next.js. Hosting is therefore open again; see `questions/open.md`.
+can also run Next.js. Elani chose Cloudflare the same day; see `2026-12-27-hosting.md`.
 
 ## Why
 Staff update the menu once, on the POS. A server-side framework keeps the Clover
